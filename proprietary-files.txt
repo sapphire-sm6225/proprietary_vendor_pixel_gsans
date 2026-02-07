@@ -1,6 +1,7 @@
 # Extracted from caiman-ota-bp3a.251105.015
 
 # Fonts
+product/etc/fonts_customization.xml
 product/fonts/GoogleSans-Regular.ttf
 product/fonts/GoogleSans-Italic.ttf
 product/fonts/GoogleSansClock-Regular.ttf
