@@ -1,4 +1,4 @@
-# Extracted from caiman-ota-bp4a.251205.006
+# Extracted from blazer-ota-cp2a.260605.012
 
 # Fonts
 product/etc/fonts_customization.xml
