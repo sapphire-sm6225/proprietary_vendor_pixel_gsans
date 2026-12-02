@@ -1,4 +1,4 @@
-# Extracted from blazer-ota-cp2a.260605.012
+# Extracted from blazer-ota-cp4a.261105.040.a1
 
 # Fonts
 product/etc/fonts_customization.xml
